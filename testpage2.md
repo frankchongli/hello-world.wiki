@@ -167,7 +167,7 @@ cd Signal-Android
 # （"SDK目录找不到。请在local.properties文件中通过sdk.dir来定义SDK的位置目录
 # 或者使用环境变量ANDROID_HOME来指明该目录" ...）
 #
-# ... 那么，下载并解压安卓的"ADT Bundle"（ADT Bundle 文件束）或者"SDK Tools only"（仅仅SDK工具）
+# ... 那么，下载并解压安卓的"ADT Bundle"（ADT Bundle文件束）或者"SDK Tools only"（仅仅SDK工具）
 # 下载网址是 http://developer.android.com/sdk/index.html
 #
 # ... 创建一个文件 /work/Signal-Android/local.properties ，让其指明到达sdk这个子目录的路径
@@ -193,11 +193,11 @@ cd Signal-Android
 ./gradlew build
 
 # 当您看到了 "Could not resolve all dependencies for configuration ':_debugCompile'.（无法解决针对配置':_debugCompile'的所有依赖库） 
-#   > Could not find com.android.support:support-v4:19.0.1."（无法找到  com.android.support:support-v4:19.0.1。）
+#   > Could not find com.android.support:support-v4:19.0.1."（无法找到 com.android.support:support-v4:19.0.1。）
 # ... 这说明，您安装了不匹配的安卓SDK构建工具库。
 # 参见 http://developer.android.com/tools/support-library/setup.html，其中介绍了安装那个库的多种方法， 
 # 例如，您可以运行 "<path-to-your>/sdk/tools/android sdk"，其中<path-to-your>是到达您的sdk的路径。
-# 并且添加上在错误信息中提及的版本，具体到这里，就是： 19.0.1
+# 并且添加上在错误信息中提及的版本，具体到这里，就是：19.0.1
 
 # 再次构建
 ./gradlew build
