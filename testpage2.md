@@ -122,7 +122,7 @@ Finished 成品交付
 
 _参见 https://github.com/WhisperSystems/Signal-Android/blob/master/BUILDING.md_
 
-_下文专门介绍了在**LINUX**或**OS X**平台上的编译方法。如果您能够并且想要贡献关于如何在其它平台上进行编译的资料：我们非常欢迎您添加这些信息。
+_下文专门介绍了在**LINUX**或**OS X**平台上的编译方法。如果您能够并且想要贡献关于如何在其它平台上进行编译的资料：我们非常欢迎您添加这些信息。_
 
 ## 前提要求
 * "安卓SDK管理器"
