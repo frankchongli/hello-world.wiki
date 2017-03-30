@@ -4,7 +4,7 @@ testpage1
 ## 设置Gradle环境
 
 We are now using gradle for our builds, so this should now be as simple as importing the build.gradle project into a recent Android Studio release. 
-我们现在使用gradle（摇篮）进行编译了，所以，现在编译这件事应该很简单了，犹如向一个新近发布的*安卓工作室*（Android Studio）版本里面导入那个build.gradle项目那样了。
+我们现在使用gradle（摇篮）进行编译了，所以，现在编译这件事应该很简单了，犹如向一个最近发布的*安卓工作室*（Android Studio）版本里面导入那个build.gradle项目那样了。
 
 1. Install [Android Studio](http://developer.android.com/sdk/installing/studio.html). 安装[安卓工作室（Android Studio）](http://developer.android.com/sdk/installing/studio.html)。
 2. Install latest version of [gradle](http://www.gradle.org/downloads). 安装最新版本的[gradle](http://www.gradle.org/downloads)。
@@ -22,7 +22,7 @@ You should now have a cleanly building Signal project in Android Studio! Make su
 ## 设置Gradle环境
 
 We are now using gradle for our builds, so this should now be as simple as importing the build.gradle project into a recent Android Studio release. 
-我们现在使用 gradle（摇篮）进行编译了，所以，现在编译这件事应该很简单了，犹如向一个新近发布的 *安卓工作室*（Android Studio）版本里面导入那个 build.gradle 项目那样了。
+我们现在使用 gradle（摇篮）进行编译了，所以，现在编译这件事应该很简单了，犹如向一个最近发布的 *安卓工作室*（Android Studio）版本里面导入那个 build.gradle 项目那样了。
 
 1. Install [Android Studio](http://developer.android.com/sdk/installing/studio.html). 安装 [安卓工作室（Android Studio）](http://developer.android.com/sdk/installing/studio.html)。
 2. Install latest version of [gradle](http://www.gradle.org/downloads). 安装最新版本的 [gradle](http://www.gradle.org/downloads)。
