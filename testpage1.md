@@ -8,7 +8,7 @@ We are now using gradle for our builds, so this should now be as simple as impor
 
 1. Install [Android Studio](http://developer.android.com/sdk/installing/studio.html). 安装[安卓工作室（Android Studio）](http://developer.android.com/sdk/installing/studio.html)。
 2. Install latest version of [gradle](http://www.gradle.org/downloads). 安装最新版本的[gradle](http://www.gradle.org/downloads)。
-3. Clone the latest Signal repository into your workspace. 克隆最新版的Signal库到您的工作目录。
+3. Clone the latest Signal repository into your workspace. 克隆最新版的Signal库到您的工作区目录。
 4. In Android Studio, close any currently open projects. You should see the **Welcome to Android Studio** window. 在安卓工作室（Android Studio）里，关闭目前打开的任何项目。您应该看到 **Welcome to Android Studio**（欢迎来到安卓工作室）窗口。 
 5. Click **Import Project**  点击 **Import Project**（导入项目）
 6. Locate the Signal project you cloned, expand it, select the **build.gradle** file and click **OK**. 找到已克隆好的Signal项目，展开它，选择 **build.gradle** 文件，并点击 **OK**（确定）。
@@ -26,7 +26,7 @@ We are now using gradle for our builds, so this should now be as simple as impor
 
 1. Install [Android Studio](http://developer.android.com/sdk/installing/studio.html). 安装 [安卓工作室（Android Studio）](http://developer.android.com/sdk/installing/studio.html)。
 2. Install latest version of [gradle](http://www.gradle.org/downloads). 安装最新版本的 [gradle](http://www.gradle.org/downloads)。
-3. Clone the latest Signal repository into your workspace. 克隆最新版的 Signal 库到您的工作目录。
+3. Clone the latest Signal repository into your workspace. 克隆最新版的 Signal 库到您的工作区目录。
 4. In Android Studio, close any currently open projects. You should see the **Welcome to Android Studio** window. 在安卓工作室（Android Studio）里，关闭目前打开的任何项目。您应该看到 **Welcome to Android Studio**（欢迎来到安卓工作室）窗口。 
 5. Click **Import Project**  点击 **Import Project**（导入项目）
 6. Locate the Signal project you cloned, expand it, select the **build.gradle** file and click **OK**. 找到已克隆好的Signal项目，展开它，选择 **build.gradle** 文件，并点击 **OK**（确定）。
