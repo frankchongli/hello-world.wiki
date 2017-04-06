@@ -1,0 +1,16 @@
+.. csv-table:: OpenERP 术语表(请按英文字母顺序排序)
+ :header: "英文", "中文", "说明"
+
+ "Business Applications", "业务流程", "出处：usability_book / 2. Business Applications"
+ "Channel Partners", "渠道业务伙伴", "出处：book / 2 / 3_CRM_Contacts / channel.rst"
+ "Draft", "草稿", "state 字段"
+ "Diagram", "图解, 简图, 图表", "出处：book / 2 / 9_Marketing / index.rst"
+ "Key Points", "关键点", ""
+ "Open", "待处理", "state 字段"
+ "OpenERP", "OpenERP", ""
+ "Partner", "业务伙伴", ""
+ "Product", "产品", ""
+ "Purchase Order", "采购订单", "指向单据时"
+ "Purchase Order", "采购", "为菜单项或者动作时"
+ "Usability Book", "用户界面设计指南", ""
+ "trunk", "当前分支", ""
